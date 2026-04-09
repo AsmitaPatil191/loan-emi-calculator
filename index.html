@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loan EMI Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="emi-root">
+    <h1 class="emi-title">Loan EMI Calculator</h1>
+    <div class="card">
+
+      <label>Loan Amount <span id="amt-lbl">₹5,00,000</span></label>
+      <input type="range" id="amount" min="10000" max="10000000" step="10000" value="500000">
+
+      <label>Interest Rate <span id="rate-lbl">8.5%</span></label>
+      <input type="range" id="rate" min="1" max="30" step="0.1" value="8.5">
+
+      <label>Tenure <span id="tenure-lbl">5 years</span></label>
+      <input type="range" id="tenure" min="1" max="30" step="1" value="5">
+
+      <div class="divider"></div>
+
+      <div class="results">
+        <div class="metric emi-box">
+          <p class="metric-label">Monthly EMI</p>
+          <p class="metric-value" id="emi">₹0</p>
+        </div>
+        <div class="metric int-box">
+          <p class="metric-label">Total Interest</p>
+          <p class="metric-value" id="interest">₹0</p>
+        </div>
+        <div class="metric tot-box">
+          <p class="metric-label">Total Payment</p>
+          <p class="metric-value" id="total">₹0</p>
+        </div>
+      </div>
+
+      <div class="bar-row">
+        <div class="bar-row-label"><span>Principal</span><span id="p-pct">50%</span></div>
+        <div class="bar-track"><div class="bar-fill-p" id="pbar" style="width:50%"></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-row-label"><span>Interest</span><span id="i-pct">50%</span></div>
+        <div class="bar-track"><div class="bar-fill-i" id="ibar" style="width:50%"></div></div>
+      </div>
+
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
